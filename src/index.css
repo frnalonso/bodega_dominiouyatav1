@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Inter:wght@400;500;600&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --font-heading: "Cinzel", serif;
+    --font-body: "Inter", sans-serif;
+
+    --color-page: #100a05;
+    --color-surface: #1b0f08;
+
+    --color-wine: #5c1f1f;
+
+    --color-gold: #c98a2e;
+    --color-gold-muted: #b8672f;
+
+    --color-cream: #f5ead6;
+    --color-cream-muted: #e8ddc9;
+}
+
+@layer base {
+    body {
+        @apply font-body;
+    }
+
+    h1,
+    h2,
+    h3 {
+        @apply font-heading;
+    }
+}
